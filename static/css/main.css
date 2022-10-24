@@ -1,0 +1,92 @@
+body  
+{  
+    margin: 0;  
+    padding: 0;  
+    background-color:#96bacbba;  
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;  
+}  
+.login{  
+        width: 382px;  
+        overflow: hidden;  
+        margin: auto;  
+        margin: 20 0 0 450px;  
+        padding: 80px;  
+        background: #1f4e54;  
+        border-radius: 15px ;  
+          
+}
+.input{
+    width: 300px;  
+    height: 30px;  
+    border: none;  
+    border-radius: 3px;  
+    padding-left: 8px; 
+}
+.button{
+    width: 150px;  
+    height: 30px;  
+    border: none;  
+    border-radius: 17px;  
+    padding-left: 7px;  
+    color: rgb(41, 41, 67);
+    background-color: #b7e2da;
+}  
+h2{  
+    text-align: center;  
+    color: #1e3c40;  
+    padding: 20px;  
+}  
+label{  
+    color: #92d3c7;  
+    font-size: 17px;
+    display: block;  
+}  
+/* #Uname{  
+    width: 300px;  
+    height: 30px;  
+    border: none;  
+    border-radius: 3px;  
+    padding-left: 8px;  
+}  
+#Pass{  
+    width: 300px;  
+    height: 30px;  
+    border: none;  
+    border-radius: 3px;  
+    padding-left: 8px;  
+      
+}
+#email{  
+    width: 300px;  
+    height: 30px;  
+    border: none;  
+    border-radius: 3px;  
+    padding-left: 8px;  
+      
+} 
+#log{  
+    width: 150px;  
+    height: 30px;  
+    border: none;  
+    border-radius: 17px;  
+    padding-left: 7px;  
+    color: rgb(41, 41, 67);
+    background-color: #b7e2da;
+}
+#signin{  
+    width: 150px;  
+    height: 30px;  
+    border: none;  
+    border-radius: 17px;  
+    padding-left: 7px;  
+    color: rgb(41, 41, 67);
+    background-color: #b7e2da; 
+}*/ 
+span{  
+    color: white;  
+    font-size: 17px;  
+}  
+/* a{  
+    float: right;  
+    background-color: #b7e2da;  
+} */

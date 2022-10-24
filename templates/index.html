@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block head %}
+
+{% endblock %}
+
+{% block body %}
+    <h2>Music List Access Page</h2><br>    
+    <div class="login">
+        {{msg}}    
+    <form id="login" method="post" action="/signup">    
+        <label><b>User Name</b></label>    
+        <input type="text" name="Uname" class="input" placeholder="Username">    
+        <br><br>
+        <label><b>Email</b></label>    
+        <input type="email" name="email" class="input" placeholder="name@email.com">    
+        <br><br>    
+        <label><b>Password</b></label>    
+        <input type="Password" name="Pass" class="input" placeholder="Password">    
+        <br><br>
+        <br><br> 
+        <input type="button" name="log" class="button" value="Log In Here">
+    </form>
+    <form id="sign up" method="post" action="/login"></form>  
+        <br><br>
+        <input type="button" name="signup" class="button" value="Sign Up Here">
+    </form>    
+</div> 
+{% endblock %}

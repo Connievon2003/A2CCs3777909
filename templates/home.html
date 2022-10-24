@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+
+{% block head %}
+
+{% endblock %}
+
+{% block body %}
+<div class="music-table">
+        <div class="container">
+            <div class="intro">
+                <h2 class="text-center">Welcome {{name}} &nbsp;</h2>
+                <p class="text-center">This is your music homepage</p>
+                <br><br>
+                <form id="logout" method="get" action="/logout">
+                    <input type="button" name="logout" class="button" value="Log out">
+                </form>
+                <br><br>
+            </div>
+        </div>
+        <div class="table">
+            <table>
+                <tr>
+                    <th>Title</th>
+                    <th>Artist</th>
+                    <th>Year</th>
+                    <th>Web_URL</th>
+                    <th>Image</th>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td><a href="">Delete</a></td>
+                </tr>
+            </table>
+        </div>
+        <div class="container">
+            <h3>Search Music</h3>
+            <form id="search" method="post" action="">    
+                <label><b>Title</b></label>    
+                <input type="text" name="Uname" class="input" placeholder="Title">    
+                <br><br>
+                <label><b>Year</b></label>    
+                <input type="text" name="email" class="input" placeholder="Year">    
+                <br><br>    
+                <label><b>Artist</b></label>    
+                <input type="text" name="Pass" class="input" placeholder="Artist">    
+                <br><br>
+                <input type="button" name="search" class="button" value="Search">   
+                <br><br>
+            </form>
+        </div>
+        <div class="table">
+            <table>
+                <tr>
+                    <th>Title</th>
+                    <th>Artist</th>
+                    <th>Year</th>
+                    <th>Web_URL</th>
+                    <th>Image</th>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td><a href="">Subscribe</a></td>
+                </tr>
+            </table>
+        </div>
+</div>
+
+{% endblock %}
