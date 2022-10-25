@@ -2,8 +2,7 @@
 # Author: Constanza von Marees
 #Student id: s3777909
 
-from flask import Flask, render_template, request, url_for
-# from flask_sqlalchemy import SQLAlchemy
+from flask import Flask, render_template, request
 from datetime import datetime
 import key_config as keys
 import boto3
@@ -16,19 +15,8 @@ dynamodb = boto3.resource('dynamodb',
                     aws_secret_access_key=keys.ACCESS_SECRET_KEY,
                     aws_session_token=keys.AWS_SESSION_TOKEN)
 
-from boto3.dynamodb.conditions import Key, Attr
-# need to remove, only for reference
-# app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///test.db'
-# db = SQLAlchemy(app)
+from boto3.dynamodb.conditions import Key
 
-# class Todo(db.Model):
-#     id = db.Column(db.Integer, primary_key=True)
-#     content = db.Column(db.String(200), nullable=False)
-#     completed = db.Column(db.DateTime, default=datetime.utcnow)
-    
-#     def __repr__(self) -> str:
-#         return super().__repr__() 
-#
 @app.route('/')
 def index():
     return render_template('index.html')

@@ -16,14 +16,26 @@ table = dynamodb.create_table(
         {
             'AttributeName': 'email',
             'KeyType': 'HASH'
+        },
+        {
+            'AttributeName': 'user_name',
+            'KeyType': 'RANGE'
         }
          
     ],
     AttributeDefinitions=[
-             {
+        {
             'AttributeName': 'email',
             'AttributeType': 'S'
-        } 
+        },
+        {
+            'AttributeName': 'user_name',
+            'AttributeType': 'S'
+        },
+                {
+            'AttributeName': 'password',
+            'AttributeType': 'S'
+        },
     ],
     ProvisionedThroughput={
         'ReadCapacityUnits': 5,
