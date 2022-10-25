@@ -11,7 +11,7 @@ dynamodb = boto3.resource('dynamodb',
 
 # Create the DynamoDB table.
 table = dynamodb.create_table(
-    TableName='userdata',
+    TableName='users',
     KeySchema=[
         {
             'AttributeName': 'email',
@@ -30,10 +30,6 @@ table = dynamodb.create_table(
         },
         {
             'AttributeName': 'user_name',
-            'AttributeType': 'S'
-        },
-                {
-            'AttributeName': 'password',
             'AttributeType': 'S'
         },
     ],

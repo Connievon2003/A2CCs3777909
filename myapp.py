@@ -24,7 +24,7 @@ def index():
 @app.route('/signup', methods=['post'])
 def signup():
     if request.method == 'POST':
-        name = request.form['name']
+        user_name = request.form['name']
         email = request.form['email']
         password = request.form['password']
         
@@ -32,7 +32,7 @@ def signup():
         
         table.put_item(
                 Item={
-        'name': name,
+        'name': user_name,
         'email': email,
         'password': password
             }
@@ -60,6 +60,7 @@ def login():
         if password == items[0]['password']:
             
             return render_template("home.html",name = name)
+        msg = "Login failed, check your input"
     return render_template("login.html")
 
 @app.route('/home')
